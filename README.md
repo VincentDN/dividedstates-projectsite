@@ -1,5 +1,7 @@
 # The Divided States
 
+Shared KCC newsletter drafting and [signup handler source](https://github.com/VincentDN/kcc-internal/tree/main/tools/newsletter/shopify-signup) now live in KCC Internal. This repository deploys its own Cloudflare Pages site and local function copy using `source:tds_projectsite`. Sync shared handler updates here as part of a reviewed deployment.
+
 Version 2.0.5 · 18 September 2026
 
 ## Roadmap notes (raise these next time we pick up site work)
